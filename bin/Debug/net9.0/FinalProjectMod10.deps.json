@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "FinalProjectMod10/1.0.0": {
+        "runtime": {
+          "FinalProjectMod10.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FinalProjectMod10/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

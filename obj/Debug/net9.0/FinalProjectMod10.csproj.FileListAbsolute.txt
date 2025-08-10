@@ -1,0 +1,14 @@
+/Users/williamsimon/Documents/FinalProjectMod10/bin/Debug/net9.0/FinalProjectMod10
+/Users/williamsimon/Documents/FinalProjectMod10/bin/Debug/net9.0/FinalProjectMod10.deps.json
+/Users/williamsimon/Documents/FinalProjectMod10/bin/Debug/net9.0/FinalProjectMod10.runtimeconfig.json
+/Users/williamsimon/Documents/FinalProjectMod10/bin/Debug/net9.0/FinalProjectMod10.dll
+/Users/williamsimon/Documents/FinalProjectMod10/bin/Debug/net9.0/FinalProjectMod10.pdb
+/Users/williamsimon/Documents/FinalProjectMod10/obj/Debug/net9.0/FinalProjectMod10.GeneratedMSBuildEditorConfig.editorconfig
+/Users/williamsimon/Documents/FinalProjectMod10/obj/Debug/net9.0/FinalProjectMod10.AssemblyInfoInputs.cache
+/Users/williamsimon/Documents/FinalProjectMod10/obj/Debug/net9.0/FinalProjectMod10.AssemblyInfo.cs
+/Users/williamsimon/Documents/FinalProjectMod10/obj/Debug/net9.0/FinalProjectMod10.csproj.CoreCompileInputs.cache
+/Users/williamsimon/Documents/FinalProjectMod10/obj/Debug/net9.0/FinalProjectMod10.dll
+/Users/williamsimon/Documents/FinalProjectMod10/obj/Debug/net9.0/refint/FinalProjectMod10.dll
+/Users/williamsimon/Documents/FinalProjectMod10/obj/Debug/net9.0/FinalProjectMod10.pdb
+/Users/williamsimon/Documents/FinalProjectMod10/obj/Debug/net9.0/FinalProjectMod10.genruntimeconfig.cache
+/Users/williamsimon/Documents/FinalProjectMod10/obj/Debug/net9.0/ref/FinalProjectMod10.dll
